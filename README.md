@@ -1,2 +1,13 @@
-# CodeAlpha_HotelReservationSystem
-Java web app for hotel room booking with room types, availability check, payment simulation and cancellation. CodeAlpha internship project.
+# Stock Trading Platform
+
+CodeAlpha Java internship project. Simulated prices, buy and sell, portfolio value history.
+
+## Run (JDK 17 or newer)
+
+```
+javac Main.java
+java Main
+```
+Open http://localhost:8080. Stop with Ctrl+C before running another project.
+
+Data is saved in `portfolio.txt`.
